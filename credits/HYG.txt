@@ -1,0 +1,26 @@
+SPACE SWING · Adapted HYG star catalogue
+File: hyg-v41-space-swing.csv (UTF-8, header and 925 records)
+
+HYG Stellar Database v4.1 by David Nash / Astronexus
+Source: https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Input: hygdata_v41.csv
+Original licence: https://github.com/astronexus/HYG-Database/blob/main/hyg/CURRENT/LICENSE
+
+The original and this adaptation are licensed under Creative Commons
+Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+SPACE SWING excluded the Sun, kept stars of apparent magnitude 4.5 or
+brighter, sorted them faintest first and selected the fields below.
+This CSV joins the game's two arrays in their original display order.
+
+J2000 right ascension (hours), declination (degrees), apparent magnitude,
+HIP identifier (HYG if no HIP), proper name (blank if absent),
+constellation abbreviation and distance in parsecs. Distance values
+outside 0 < d < 100000 were replaced by 0 to indicate missing data.
+
+You may share and adapt this catalogue, including commercially.
+Credit the source, retain attribution and licence information, indicate
+changes and license adaptations under CC BY-SA 4.0 or a compatible
+licence as specified in its terms. No endorsement is implied.

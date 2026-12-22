@@ -1,0 +1,25 @@
+SPACE SWING · Screenshot credits (01–05)
+Maps were reduced in size, rendered as pixel art and framed with graphic titles. Images 01 and 02 were cropped.
+
+01 · Earth
+Day — Planet textures by Solar System Scope / INOVE, CC BY 4.0
+https://www.solarsystemscope.com/textures/
+Night — NASA Earth Observatory / Goddard Space Flight Center, Black Marble 2016 (Joshua Stevens, Miguel Román), used as a lighting mask.
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+
+03 · Saturn and Mimas
+Saturn — NASA/ESA Hubble Space Telescope, OPAL program (PI Amy Simon), Michael Wong, STScI. CC BY 4.0. Missing southern coverage filled by mirroring northern data.
+https://archive.stsci.edu/hlsp/opal
+This work used data acquired from the NASA/ESA HST Space Telescope, associated with OPAL program (PI: Simon, GO13937), and archived by the Space Telescope Science Institute, which is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5-26555. All maps are available at http://dx.doi.org/10.17909/T9G593.
+Mimas — NASA/JPL/Space Science Institute, Cassini and Voyager via USGS Astrogeology.
+
+05 · Jupiter and its moons
+Jupiter — NASA/JPL/Space Science Institute, Cassini PIA07782.
+https://science.nasa.gov/photojournal/cassinis-best-maps-of-jupiter-cylindrical-map/
+Io and Europa — NASA/JPL, Galileo and Voyager via USGS Astrogeology.
+
+CC BY 4.0 applies to the Earth day and Saturn maps.
+https://creativecommons.org/licenses/by/4.0/
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+https://www.jpl.nasa.gov/jpl-image-use-policy/
+No endorsement by the credited organisations is implied.

@@ -1,0 +1,111 @@
+# Third-party notices
+
+SPACE SWING의 배포물(`dist/`)에 들어가는 제3자 코드와 자료의 고지다. 이미지와 사실 자료의 출처와 라이선스는 게임 안 크레딧(ⓘ)과 [ASSETS.md](ASSETS.md)에 있다. 감사 결과는 [docs/legal/ASSET-LICENSE-AUDIT.md](docs/legal/ASSET-LICENSE-AUDIT.md)에 있다.
+
+## 소프트웨어
+
+런타임 npm 의존성은 없다(`package.json`의 패키지는 모두 개발용이다). 빌드 결과물에 남는 제3자 코드는 아래 하나다.
+
+### Vite (modulepreload polyfill)
+
+`dist/assets/index-*.js` 첫 부분에 Vite가 넣는 modulepreload 폴리필이 들어간다. 확인한 Vite 버전은 7.3.8이다.
+
+```
+MIT License
+
+Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+빌드 도구(TypeScript, esbuild, Rollup, tsx)는 결과물에 코드를 남기지 않는 것으로 본다. 번들을 줄 단위로 대조하지는 않았다.
+
+태양과 토성 고리는 코드로 그린다. 보관용 sun.jpg와 saturn-ring-alpha.png는 배포하지 않는다.
+
+## 별 목록 · HYG v4.1
+
+HYG Stellar Database v4.1 — David Nash / Astronexus
+Source: https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT (hygdata_v41.csv)
+Original and adapted catalogue: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+
+SPACE SWING은 태양을 제외한 겉보기등급 4.5 이하의 별 925개를 어두운 순서부터 정렬했다. J2000 적경(시간)·적위(도), 겉보기등급, HIP 번호(없으면 HYG 번호), 고유명, 별자리 약자와 거리(pc)를 추려 위치와 표지 정보 두 배열로 변환했다. 거리가 0 초과 100000 미만이 아니면 미상(0)으로 표시했다. 가공한 별 목록도 같은 CC BY-SA 4.0으로 제공한다.
+
+## 천체 위치와 지도
+
+지구 중심 태양·달 위치 및 달 속도: NASA/JPL Horizons, DE441 (JD 2451545.0 TDB), https://ssd.jpl.nasa.gov/horizons/ . 게임 화면에 맞게 좌표 변환·투영.
+
+지구 야간 불빛: NASA Earth Observatory / Goddard Space Flight Center, Black Marble 2016 (Joshua Stevens, Miguel Román), https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/ . 축소 후 야간 조명 마스크로 사용. NASA Media Guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+## CC BY 4.0 자료 (요약)
+
+전문: https://creativecommons.org/licenses/by/4.0/legalcode
+
+| 자료 | 저작자 표기 | 변경 |
+| --- | --- | --- |
+| 지구(낮)·해왕성 텍스처 | Planet textures by Solar System Scope (https://www.solarsystemscope.com/textures/) | 낮은 해상도로 줄임. 픽셀 렌더러가 다시 샘플링함 |
+| 천왕성 지도 | NASA/ESA Hubble Space Telescope, OPAL program (PI Amy Simon), STScI. doi:10.17909/T9G593 (https://archive.stsci.edu/hlsp/opal) | 크기를 바꿈. 관측 가장자리의 색 번짐을 지우고, 관측되지 않은 남반구는 가장 가까운 관측 띠의 색으로 채움 |
+| 토성 지도 | NASA/ESA Hubble Space Telescope, OPAL program (PI Amy Simon), Michael Wong, STScI. doi:10.17909/T9G593 (https://archive.stsci.edu/hlsp/opal) | 크기를 줄임. 관측이 없는 남반구는 북반구를 적도 기준으로 대칭 복사해 채움 |
+| 도감 M87* 블랙홀 그림자 사진 (assets/m87-eht.jpg) | EHT Collaboration (https://www.eso.org/public/images/eso1907a/) | ESO 배포 JPEG의 파일명만 변경 |
+
+OPAL 프로그램이 요청한 감사 문구(천왕성·토성 지도, 원문 그대로):
+
+> This work used data acquired from the NASA/ESA HST Space Telescope, associated with OPAL program (PI: Simon, GO13937), and archived by the Space Telescope Science Institute, which is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5-26555. All maps are available at http://dx.doi.org/10.17909/T9G593.
+
+## 퍼블릭 도메인 자료
+
+표기 의무는 없지만 출처를 밝힌다. 수성: USGS Astrogeology, Mariner 10 data (NASA/JPL) — 크기를 줄이고, 찍히지 않은 곳(약 56%)은 절차 생성 크레이터 지형으로 채움(관측 아닌 표현, T30). 달: NASA's Scientific Visualization Studio (Ernie Wright), CGI Moon Kit; LRO LROC WAC (NASA/GSFC/Arizona State University) — 크기를 줄이고 채도·밝기를 낮춤. 포보스: USGS Astrogeology, Phobos Global Shaded Relief (Viking 기반, NASA/JPL) — 사진이 아닌 음영기복 지도, 크기를 줄이고 밝기·색조를 바꿈(T36). 데이모스는 지도 없이 절차 생성한 바위 모양(표현).
+
+## JPL 정책·공동 크레딧 자료
+
+JPL Image Use Policy: https://www.jpl.nasa.gov/jpl-image-use-policy/
+
+화성 Viking 모자이크와 금성 Magellan 레이더 지도: Caltech/JPL/USGS. https://space.jpl.nasa.gov/tmaps/mars.html 및 https://space.jpl.nasa.gov/tmaps/venus.html . 두 지도를 축소하고 금성에는 화면에서 색을 입힘.
+
+목성 지도: NASA/JPL/Space Science Institute, Cassini PIA07782. https://science.nasa.gov/photojournal/cassinis-best-maps-of-jupiter-cylindrical-map/ . 축소 후 픽셀 렌더러로 다시 샘플링.
+
+세레스·베스타 지도: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA (Dawn; PIA20354 세레스 컬러 강조 지도, PIA14703 베스타 적도·남반구 지도). JPL Image Use Policy에 따라 캡션 크레딧을 그대로 적는다. NASA·Caltech·JPL의 보증을 뜻하지 않는다. 변경: 크기를 줄이고 밝기만 씀, 세레스는 메르카토르 → 등장방형 재투영, 찍히지 않은 극 쪽(베스타는 북쪽 절반)은 회색으로 채운 표현(관측 아님), 베스타 원본에 박힌 크레딧 글자 부분은 잘라냄.
+
+갈릴레이 위성 지도(이오·유로파·가니메데·칼리스토): USGS Astrogeology, Galileo SSI·Voyager 전역 모자이크(NASA/JPL). 미국 퍼블릭 도메인. NASA·USGS의 보증을 뜻하지 않는다. 변경: 크기를 4분의 1로 줄임(색·밝기는 관측 그대로).
+
+토성 위성 지도(미마스·엔셀라두스·테티스·디오네·레아·타이탄·이아페투스): NASA/JPL/Space Science Institute(Cassini, 일부 Voyager), USGS Astrogeology WMS 경유. JPL 이미지 사용 정책에 따라 사용. NASA·JPL·USGS의 보증을 뜻하지 않는다. 변경: 크기를 4분의 1로 줄임(색·밝기는 관측 그대로).
+
+트리톤 지도: NASA/JPL-Caltech/Lunar & Planetary Institute (PIA18668, Voyager 2 컬러 지도), USGS Astrogeology WMS 경유. JPL 이미지 사용 정책에 따라 사용. NASA·JPL·LPI·USGS의 보증을 뜻하지 않는다. 변경: 크기를 4분의 1로 줄이고, Voyager 2가 찍지 않은 곳(약 39%)은 찍힌 곳의 평균 색으로 채움(그 부분은 관측이 아닌 표현). 네레이드·미란다는 지도 없이 코드로 만든 바위 모양(표현)이다.
+
+명왕성·카론·아로코스·67P 혜성(챕터 8, T60): 제3자 지도나 사진을 쓰지 않는다. 명왕성·카론은 알려진 큰 지형을 따라 코드로 생성한 지도, 아로코스·67P는 코드로 만든 두 덩이 모양이다(모두 관측이 아닌 표현). 67P의 Rosetta NAVCAM 사진(ESA, CC BY-SA 3.0 IGO)과 New Horizons 사진은 쓰지 않았다.
+
+트라피스트-1의 일곱 행성·베텔게우스의 두 행성·적색왜성·백색왜성·알파 센타우리·베텔게우스(챕터 B1, T65): 제3자 사진이나 그림을 쓰지 않는다. 행성은 고정 시드로 코드가 생성한 지도, 별은 코드로 그린 모양이다(모두 관측이 아닌 표현). 아틀라스 후보(ESO eso1706a 상상화, eso2003a·eso0307a, ESA/Hubble heic0516a·potw1343a 사진, CC BY 4.0, 상업 조건부·미확인)는 쓰지 않았다.
+
+고리·나선·용골자리·게·오리온·독수리 성운(챕터 B2, T67): 제3자 사진이나 그림을 쓰지 않는다. 가운데 별·펄서·원시별은 코드로 그린 모양이고, 껍질 벽·감속 기둥·구름은 게임 장치다(실제 껍질은 기체라 단단하지도 돌지도 않는다. 모두 관측이 아닌 표현). 아틀라스 후보(ESA/Webb weic2320a·weic2205a·weic2216b, ESA/Hubble heic0515a·heic0601a, ESO eso1205a, CC BY 4.0, 상업 조건부)는 쓰지 않았다.
+
+헤라클레스 구상성단(M13)·오메가 센타우리·우리은하·궁수자리 A*(챕터 B3, T68): 제3자 사진이나 영상을 쓰지 않는다. 성단 별·S별·블랙홀·은하는 코드로 그린 모양이고, 별 사이 거리와 S별 주기는 게임용으로 압축했다(모두 관측이 아닌 표현). 아틀라스 후보(ESA/Hubble opo0840a, ESO eso0844a·eso0932a, EHT eso2208-eht-mwa, CC BY 4.0, 상업 조건부)는 쓰지 않았고, Gaia 전천 지도(ESA/Gaia/DPAC, CC BY-SA 3.0 IGO)는 동일조건변경허락이라 굽지 않았다.
+
+대·소마젤란은하·안드로메다은하·소용돌이은하(M51)·솜브레로은하·바람개비은하·M87·M87*(챕터 B4, T69): 비행 장면에는 제3자 사진이나 영상을 쓰지 않는다. 별도 도감 사진은 위 EHT 항목 참조. 은하·구상성단·블랙홀은 코드로 그린 모양이고, 제트 레일은 M87의 제트에서 따온 게임 장치다(실제 제트는 입자의 흐름이라 배를 실어 나르지 않는다). 크기·끄는 힘·위성 은하의 주기·거리는 게임 값이다(모두 관측이 아닌 표현). 아틀라스 후보(ESO eso1033a·eso1008a·eso1907a, ESA/Hubble heic1502a·heic0506a·opo0328a·opo0020a, NOIRLab noirlab2315a, CC BY 4.0, 상업 조건부)는 쓰지 않았다.
+
+처녀자리·머리털자리 은하단·SMACS 0723·허블 울트라 딥 필드·우주 거대구조(챕터 B5, T71): 제3자 사진이나 영상을 쓰지 않는다. 은하·은하단·젊은 블랙홀·필라멘트·보이드는 코드로 그린 모양이고, 필라멘트의 흐름과 보이드의 연료 두 배는 게임 장치다(실제 필라멘트는 배를 밀지 않는다). 크기·끄는 힘·거리는 게임 값이다(모두 관측이 아닌 표현). 아틀라스 후보(NOIRLab noao0808a, ESA/Hubble heic0813a·heic0406a, ESA/Webb weic2209a, CC BY 4.0, 상업 조건부; NASA SVS 14598 시뮬레이션, 조건부)는 쓰지 않았다.
+
+우주배경복사 지도(엔딩, T71): `cmb/planck-cmb.jpg` — Credit: ESA and the Planck Collaboration. Source: https://www.esa.int/ESA_Multimedia/Images/2013/03/Planck_CMB . License: Creative Commons Attribution-ShareAlike 3.0 IGO (CC BY-SA 3.0 IGO), https://creativecommons.org/licenses/by-sa/3.0/igo/ . 변경: 1920×960을 1024×512로 줄이고 JPEG로 다시 압축했다. 동일조건변경허락이므로 이 파일만 같은 라이선스로 배포하며, 다른 텍스처나 아틀라스와 합치지 않은 별도 파일로 둔다(라이선스 안내: `cmb/LICENSE.txt`). 게임의 나머지 부분은 이 라이선스의 대상이 아니다.
+
+## 데스크톱 래퍼
+
+이 문서는 공통 웹 콘텐츠의 고지다. 데스크톱의 네이티브 구성품 고지는 별도 NATIVE-NOTICES.txt 및 F1 화면을 참조한다.
+
+## 보증 부인
+
+NASA, JPL, USGS, ESA, ESO, STScI, EHT Collaboration, Solar System Scope는 이 게임을 후원하거나 보증하지 않는다.
