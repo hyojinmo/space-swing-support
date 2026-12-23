@@ -84,9 +84,9 @@ JPL Image Use Policy: https://www.jpl.nasa.gov/jpl-image-use-policy/
 
 갈릴레이 위성 지도(이오·유로파·가니메데·칼리스토): USGS Astrogeology, Galileo SSI·Voyager 전역 모자이크(NASA/JPL). 미국 퍼블릭 도메인. NASA·USGS의 보증을 뜻하지 않는다. 변경: 크기를 4분의 1로 줄임(색·밝기는 관측 그대로).
 
-토성 위성 지도(미마스·엔셀라두스·테티스·디오네·레아·타이탄·이아페투스): NASA/JPL/Space Science Institute(Cassini, 일부 Voyager), USGS Astrogeology WMS 경유. JPL 이미지 사용 정책에 따라 사용. NASA·JPL·USGS의 보증을 뜻하지 않는다. 변경: 크기를 4분의 1로 줄임(색·밝기는 관측 그대로).
+토성 위성 지도(미마스·엔셀라두스·테티스·디오네·레아·타이탄·이아페투스): NASA/JPL/Space Science Institute(Cassini, 일부 Voyager). 타이탄 PIA19658·테티스 PIA14931: NASA/JPL-Caltech/Space Science Institute. USGS Astrogeology WMS 경유. JPL 이미지 사용 정책에 따라 사용. NASA·JPL·USGS의 보증을 뜻하지 않는다. 변경: 크기를 4분의 1로 줄임(색·밝기는 관측 그대로).
 
-트리톤 지도: NASA/JPL-Caltech/Lunar & Planetary Institute (PIA18668, Voyager 2 컬러 지도), USGS Astrogeology WMS 경유. JPL 이미지 사용 정책에 따라 사용. NASA·JPL·LPI·USGS의 보증을 뜻하지 않는다. 변경: 크기를 4분의 1로 줄이고, Voyager 2가 찍지 않은 곳(약 39%)은 찍힌 곳의 평균 색으로 채움(그 부분은 관측이 아닌 표현). 네레이드·미란다는 지도 없이 코드로 만든 바위 모양(표현)이다.
+트리톤 지도: Dr. Paul Schenk, NASA/JPL-Caltech/Lunar & Planetary Institute (PIA18668, Voyager 2 컬러 지도), USGS Astrogeology WMS 경유. JPL 이미지 사용 정책에 따라 사용. NASA·JPL·LPI·USGS의 보증을 뜻하지 않는다. 변경: 크기를 4분의 1로 줄이고, Voyager 2가 찍지 않은 곳(약 39%)은 찍힌 곳의 평균 색으로 채움(그 부분은 관측이 아닌 표현). 네레이드·미란다는 지도 없이 코드로 만든 바위 모양(표현)이다.
 
 명왕성·카론·아로코스·67P 혜성(챕터 8, T60): 제3자 지도나 사진을 쓰지 않는다. 명왕성·카론은 알려진 큰 지형을 따라 코드로 생성한 지도, 아로코스·67P는 코드로 만든 두 덩이 모양이다(모두 관측이 아닌 표현). 67P의 Rosetta NAVCAM 사진(ESA, CC BY-SA 3.0 IGO)과 New Horizons 사진은 쓰지 않았다.
 
