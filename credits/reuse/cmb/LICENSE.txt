@@ -1,0 +1,25 @@
+planck-cmb.jpg — the cosmic microwave background as seen by Planck (2013)
+
+Credit: ESA and the Planck Collaboration
+Source: https://www.esa.int/ESA_Multimedia/Images/2013/03/Planck_CMB
+Licence: Creative Commons Attribution-ShareAlike 3.0 IGO (CC BY-SA 3.0 IGO)
+         https://creativecommons.org/licenses/by-sa/3.0/igo/
+Modified: resized from 1920×960 to 1024×512 and re-compressed (JPEG). No other change.
+
+This file (and only this file) is distributed under CC BY-SA 3.0 IGO, the same licence as the original:
+you may share and adapt it, also commercially, if you credit "ESA and the Planck Collaboration",
+link the licence, say that it was changed, and distribute your adaptations under the same licence.
+It is kept as a separate file and is not combined into any other texture or atlas. The game shows it
+on the ending screen with the credit line above. The rest of Space Swing is not covered by this licence.
+
+---
+
+planck-cmb.jpg — 플랑크가 본 우주배경복사(2013)
+
+크레딧: ESA and the Planck Collaboration
+출처: https://www.esa.int/ESA_Multimedia/Images/2013/03/Planck_CMB
+라이선스: 크리에이티브 커먼즈 저작자표시-동일조건변경허락 3.0 IGO (CC BY-SA 3.0 IGO)
+수정: 1920×960을 1024×512로 줄이고 JPEG로 다시 압축했다. 그 밖에는 바꾸지 않았다.
+
+이 파일만 원본과 같은 CC BY-SA 3.0 IGO로 배포한다. 다른 텍스처나 아틀라스와 합치지 않은 별도 파일이며,
+게임은 엔딩 화면에서 위 크레딧과 함께 보여 준다. 게임의 나머지 부분은 이 라이선스의 대상이 아니다.
